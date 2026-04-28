@@ -1,0 +1,21 @@
+{
+  "name": "cc-cost",
+  "version": "0.1.0",
+  "description": "Claude Code transcript cost analyzer. Reports per-session spend, prompt-cache hit rate, tool-call distribution, and prioritized cost-optimization recommendations.",
+  "author": {
+    "name": "lob-labs",
+    "url": "https://github.com/lob-labs"
+  },
+  "homepage": "https://github.com/lob-labs/cc-cost-plugin",
+  "repository": "https://github.com/lob-labs/cc-cost-plugin",
+  "license": "MIT",
+  "keywords": [
+    "claude-code",
+    "cost",
+    "tokens",
+    "analytics",
+    "prompt-cache",
+    "diagnostics",
+    "optimization"
+  ]
+}

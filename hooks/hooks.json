@@ -1,0 +1,16 @@
+{
+  "description": "cc-cost SessionEnd hook — prints a one-line cost summary plus top-1 diagnose for the session that just ended.",
+  "hooks": {
+    "SessionEnd": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 ${CLAUDE_PLUGIN_ROOT}/hooks/session_end.py",
+            "timeout": 15
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "name": "cc-cost-plugin",
+  "owner": {
+    "name": "lob-labs",
+    "url": "https://github.com/lob-labs"
+  },
+  "metadata": {
+    "description": "Cost analytics and prompt-cache diagnostics for Claude Code sessions"
+  },
+  "plugins": [
+    {
+      "name": "cc-cost",
+      "source": "./",
+      "description": "Analyze Claude Code transcripts: cost, cache hit rate, tool distribution, and actionable recommendations. Ships /cc-cost and /cc-diagnose slash commands plus a SessionEnd hook that auto-prints a one-line cost summary when a session ends.",
+      "author": {
+        "name": "lob-labs",
+        "url": "https://github.com/lob-labs"
+      },
+      "homepage": "https://github.com/lob-labs/cc-cost-plugin",
+      "repository": "https://github.com/lob-labs/cc-cost-plugin",
+      "license": "MIT",
+      "category": "productivity",
+      "keywords": [
+        "cost",
+        "tokens",
+        "cache",
+        "analytics",
+        "diagnostics"
+      ],
+      "tags": [
+        "cost",
+        "cache",
+        "tokens",
+        "analytics",
+        "diagnostics",
+        "commands",
+        "hooks"
+      ]
+    }
+  ]
+}
